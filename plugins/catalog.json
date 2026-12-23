@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T13:18:32.817Z",
+  "plugins": [
+    {
+      "id": "qr.tree",
+      "name": "二维码树",
+      "version": "2.0.0",
+      "author": "HYEROOCAT",
+      "description": "二维码变 3D 树循环 GIF",
+      "details": "拖入二维码图片自动识别链接（也可手动输入），选春夏秋冬四种 3D 树样式，生成树 ↔ 二维码翻转的循环动图 GIF（430×430、50fps、双翻无缝循环），生成后可预览并一键保存到桌面。全程本地离线运行，不上传任何数据。",
+      "permissions": [
+        "保存 GIF 到桌面",
+        "用浏览器打开链接"
+      ],
+      "entry": "panel.html",
+      "size": 845733,
+      "sha256": "5b0d781a212b82fdf81de640a311b8817512953c9092d60cc65f80f8dbcc9bc5",
+      "url": "plugins/files/qr.tree-2.0.0.zip"
+    }
+  ]
+}
