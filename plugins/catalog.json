@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T06:14:03.969Z",
+  "updatedAt": "2026-12-26T20:50:27.785Z",
   "plugins": [
     {
       "id": "hyerocat.music",
@@ -39,6 +39,23 @@
       "size": 170345,
       "sha256": "a993ff5e73f54132adecf57626cc6525b411a3f15a123292f333575d40eae225",
       "url": "plugins/files/hyerocat.timetable-1.1.1.zip"
+    },
+    {
+      "id": "hyerocat.weibo",
+      "name": "微博超话签到",
+      "version": "1.0.0",
+      "author": "HYEROOCAT",
+      "description": "登录微博，同步关注超话，一键签到",
+      "details": "登录微博账号后同步你关注的超话，支持一键签到；登录态只保存在本机，不保存账号密码。使用微博网页端接口，非官方开放接口，如遇风控或接口调整可能暂时无法签到。",
+      "permissions": [
+        "打开微博登录窗口并在插件数据目录保存登录态",
+        "读取你的微博头像、昵称和关注的超话列表",
+        "调用微博超话签到接口并保存签到状态"
+      ],
+      "entry": "panel.html",
+      "size": 186808,
+      "sha256": "284f3d0b43a5f90a7c6ae2a53bb9a6eeb435cb96a0934ae148326bfbcfca00fc",
+      "url": "plugins/files/hyerocat.weibo-1.0.0.zip"
     },
     {
       "id": "qr.tree",
