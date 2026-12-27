@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:57:48.631Z",
+  "updatedAt": "2026-12-27T01:08:38.602Z",
   "plugins": [
     {
       "id": "hyerocat.leaderboard",
       "name": "AI 模型榜",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "HYEROOCAT",
       "description": "AIHOT 大模型排行榜与评分",
-      "details": "通过 AIHOT 模型榜查看综合、编程、科研、专业办公、知识问答五个榜单的模型排名、AIHOT 评分、上线日期和官方 API 价格，支持按模型或厂商搜索；评分只采用第三方评测机构实测成绩，数据来自 AIHOT 社区整理，非官方排名。",
+      "details": "通过 AIHOT 模型榜查看综合、编程、科研、专业办公、知识问答五个榜单的模型排名、AIHOT 评分、上线日期和官方 API 价格，支持按模型或厂商搜索，并可按国产/海外、开源/闭源筛选（开源权重来自 AIHOT 每个模型页的开放 Markdown）；评分只采用第三方评测机构实测成绩，数据来自 AIHOT 社区整理，非官方排名。",
       "permissions": [
         "联网访问 AIHOT 获取模型排行榜信息",
         "在插件数据目录保存最近一次榜单结果"
       ],
       "entry": "panel.html",
-      "size": 160786,
-      "sha256": "afa44926ccef37d4b07152961e97dbc79181d8a2d83edeb3bece2ad6693789e7",
-      "url": "plugins/files/hyerocat.leaderboard-1.0.2.zip"
+      "size": 165539,
+      "sha256": "e6199a57985ea89a20133d0151a05f6d77868497daec2185f9f062c86f184f0d",
+      "url": "plugins/files/hyerocat.leaderboard-1.0.3.zip"
     },
     {
       "id": "hyerocat.music",
