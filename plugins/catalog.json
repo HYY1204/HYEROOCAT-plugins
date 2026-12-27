@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:52:21.650Z",
+  "updatedAt": "2026-12-27T00:48:49.038Z",
   "plugins": [
+    {
+      "id": "hyerocat.leaderboard",
+      "name": "AI 模型榜",
+      "version": "1.0.0",
+      "author": "HYEROOCAT",
+      "description": "AIHOT 大模型排行榜与评分",
+      "details": "通过 AIHOT 模型榜查看综合、编程、科研、专业办公、知识问答五个榜单的模型排名、AIHOT 评分、上线日期和官方 API 价格，支持按模型或厂商搜索；评分只采用第三方评测机构实测成绩，数据来自 AIHOT 社区整理，非官方排名。",
+      "permissions": [
+        "联网访问 AIHOT 获取模型排行榜信息",
+        "在插件数据目录保存最近一次榜单结果"
+      ],
+      "entry": "panel.html",
+      "size": 20723,
+      "sha256": "a24435a320ef2695f62024183da63214622f5b6f7eee8d7d2c4438d7e810106f",
+      "url": "plugins/files/hyerocat.leaderboard-1.0.0.zip"
+    },
     {
       "id": "hyerocat.music",
       "name": "音乐播放器",
