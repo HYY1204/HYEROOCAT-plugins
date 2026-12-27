@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:21:29.419Z",
+  "updatedAt": "2026-12-27T02:27:09.811Z",
   "plugins": [
     {
       "id": "hyerocat.codex-reset",
@@ -39,7 +39,7 @@
       "name": "音乐播放器",
       "version": "1.4.5",
       "author": "HYEROOCAT",
-      "description": "扫码登录 QQ 音乐 / 网易云音乐 / 酷狗音乐，同步歌单和自建歌单随时听",
+      "description": "扫码登录QQ/网易云/酷狗音乐",
       "details": "QQ 音乐、网易云音乐、酷狗音乐三平台扫码登录，同步歌单和「我喜欢」，在线搜歌/搜音乐库、播放与滚动歌词、点歌词跳播；支持自建歌单、自定义播放页背景、播放列表和多种播放模式。登录态仅存本机，不保存账号密码；非官方接口，可用内容取决于账号会员和版权。",
       "permissions": [
         "联网访问三个音乐平台接口并播放歌曲",
@@ -50,8 +50,8 @@
         "在插件数据目录保存播放设置和所选平台"
       ],
       "entry": "panel.html",
-      "size": 4705687,
-      "sha256": "d5f0d4b3835a05d6b298b3a94235de86ff6cd2f739312836df30575137b4a1e4",
+      "size": 4705672,
+      "sha256": "4e33fe03fe8dccb9f41ed6367f329eafae278bc5853e51ed915aba79469f295e",
       "url": "plugins/files/hyerocat.music-1.4.5.zip"
     },
     {
