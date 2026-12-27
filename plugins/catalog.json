@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T04:46:45.198Z",
+  "updatedAt": "2026-12-27T04:51:26.571Z",
   "plugins": [
     {
       "id": "hyerocat.codex-reset",
@@ -21,7 +21,7 @@
     {
       "id": "hyerocat.douyin-spark",
       "name": "抖音续火花",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "HYEROOCAT",
       "description": "选择好友一键续火花",
       "details": "扫码登录抖音后同步私信会话，勾选好友一键发送续火花表情，也可把常续的好友设为固定续火花、打开后自动勾选；登录态只保存在本机，不保存账号密码。使用抖音网页端，如遇页面调整可能暂时失效。",
@@ -31,9 +31,9 @@
         "在私信会话中发送续火花表情"
       ],
       "entry": "panel.html",
-      "size": 30508,
-      "sha256": "a99848230d84917ad919b8d247e14c2020bb95efb5b4862ccf52423f82b58193",
-      "url": "plugins/files/hyerocat.douyin-spark-1.0.2.zip"
+      "size": 30717,
+      "sha256": "5b6806e7095d9183ee08b505568a25fdba774499dbb902e00a64050df03d0e95",
+      "url": "plugins/files/hyerocat.douyin-spark-1.0.3.zip"
     },
     {
       "id": "hyerocat.leaderboard",
