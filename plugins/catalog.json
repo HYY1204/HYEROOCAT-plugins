@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:13:04.505Z",
+  "updatedAt": "2026-12-27T02:21:29.419Z",
   "plugins": [
+    {
+      "id": "hyerocat.codex-reset",
+      "name": "Codex 重置监控",
+      "version": "1.0.0",
+      "author": "HYEROOCAT",
+      "description": "监控 Codex 重置预告与统计",
+      "details": "通过 AIHOT 社区监测查看 Codex 额度重置预告、预计生效时间、上次重置和近 90 天统计；不读取个人账户额度，数据为社区整理与推算，非 OpenAI 官方页面。",
+      "permissions": [
+        "联网访问 AIHOT 获取 Codex 额度重置信息",
+        "在插件数据目录保存最近一次监控结果"
+      ],
+      "entry": "panel.html",
+      "size": 39610,
+      "sha256": "7f08d0bf3f73947908ae8f352cf84f150e63a97317325f4118489eaf5ba5e9e0",
+      "url": "plugins/files/hyerocat.codex-reset-1.0.0.zip"
+    },
     {
       "id": "hyerocat.leaderboard",
       "name": "AI 模型榜",
