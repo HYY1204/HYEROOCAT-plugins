@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:07:47.173Z",
+  "updatedAt": "2026-12-27T18:17:30.426Z",
   "plugins": [
     {
       "id": "hyerocat.codex-reset",
@@ -92,7 +92,7 @@
     {
       "id": "hyerocat.weibo",
       "name": "微博超话签到",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "author": "HYEROOCAT",
       "description": "登录微博,同步关注超话,一键签到",
       "details": "登录微博账号后同步你关注的超话，支持一键签到；登录态只保存在本机，不保存账号密码。使用微博网页端接口，非官方开放接口，如遇风控或接口调整可能暂时无法签到。可在面板打开「签到提醒」：打开后若还有未签到的超话会用桌宠头顶的消息弹窗提醒（只显示未签到数量，不显示具体超话），每晚 20:00 后仍没签完的也会再提醒一次；提醒弹窗会一直显示，点击可打开插件，也可手动关闭。",
@@ -103,9 +103,9 @@
         "开启签到提醒后，在后台定时检查并在还有未签到超话时通过桌宠消息弹窗提醒"
       ],
       "entry": "panel.html",
-      "size": 190472,
-      "sha256": "cb738055155feec03ded56e43388289da2c66e875134f205ed4a7d6ec1ca835a",
-      "url": "plugins/files/hyerocat.weibo-1.1.4.zip"
+      "size": 190523,
+      "sha256": "7b82c536d36c2c08b6a22be15e21bd25467da531889cae1f140b4ecd3b5e7162",
+      "url": "plugins/files/hyerocat.weibo-1.1.5.zip"
     },
     {
       "id": "qr.tree",
