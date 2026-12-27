@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:53:56.010Z",
+  "updatedAt": "2026-12-27T05:59:02.086Z",
   "plugins": [
     {
       "id": "hyerocat.codex-reset",
@@ -21,7 +21,7 @@
     {
       "id": "hyerocat.douyin-spark",
       "name": "抖音续火花",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "author": "HYEROOCAT",
       "description": "选择好友一键续火花",
       "details": "扫码登录抖音后同步私信会话，只显示有火花的好友（手机上出现新火花时刷新就会加入）；每天零点火花自动重置为未续（徽章灰暗）；抖音火花按当天有没有互发消息判定、发什么内容效果都一样：点一键续火花只是我这边发出，要等对方今天也发过消息（文字/视频/表情/续火花都算）才算续上并点亮变橙色；对方今天先发过消息时我点一键续火花回复后立即点亮；可一键选中未续或全选后逐个发送；登录态只保存在本机，不保存账号密码。使用抖音网页端，如遇页面调整可能暂时失效。",
@@ -31,9 +31,9 @@
         "在私信会话中发送续火花表情"
       ],
       "entry": "panel.html",
-      "size": 34064,
-      "sha256": "c8e432078c65075107f4685b8c251d9debf1b1843cbcf0a6fc94e84bb0bcac06",
-      "url": "plugins/files/hyerocat.douyin-spark-1.0.12.zip"
+      "size": 34828,
+      "sha256": "7c3109243f56dfc915c37655f99cdf4e6709346f09f0b1c0f6e0a21d0b55b58e",
+      "url": "plugins/files/hyerocat.douyin-spark-1.0.13.zip"
     },
     {
       "id": "hyerocat.leaderboard",
