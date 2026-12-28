@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:45:26.246Z",
+  "updatedAt": "2026-12-28T02:17:10.527Z",
   "plugins": [
     {
       "id": "hyerocat.codex-reset",
       "name": "Codex 重置监控",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "HYEROOCAT",
       "description": "监控 Codex 重置预告与统计",
       "details": "通过 AIHOT 社区监测查看 Codex 额度重置预告、预计生效时间、上次重置和近 90 天统计；不读取个人账户额度，数据为社区整理与推算，非 OpenAI 官方页面。",
@@ -14,9 +14,9 @@
         "在插件数据目录保存最近一次监控结果"
       ],
       "entry": "panel.html",
-      "size": 39610,
-      "sha256": "7f08d0bf3f73947908ae8f352cf84f150e63a97317325f4118489eaf5ba5e9e0",
-      "url": "plugins/files/hyerocat.codex-reset-1.0.0.zip"
+      "size": 39567,
+      "sha256": "e936c5b3a990b0ff0b8b3ff90c42996e65a4ca092ae69c8b9fcbf9002725fc94",
+      "url": "plugins/files/hyerocat.codex-reset-1.0.1.zip"
     },
     {
       "id": "hyerocat.douyin-spark",
